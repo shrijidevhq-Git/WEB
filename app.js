@@ -1,152 +1,213 @@
 /* ==========================================================================
-   Sri Ji Emporim — Interactive Catalog, Gallery & Contact Logic
+   Sri Ji Emporim — Interactive Jewellery Catalog, Gallery & Inquiry Logic
+   Atkhamba Bazar, Vrindavan · WhatsApp: +91 99979 47888
    ========================================================================== */
+
+const WHATSAPP_NUMBER = '919997947888';
 
 const CATALOG_ITEMS = [
   {
-    id: 'chand-pearl-pendant',
-    name: 'Chand Pearl Pendant',
-    category: 'Necklaces',
-    price: 4850,
+    id: 'shri-radha-pendant',
+    name: 'Shri Radha Stone-Studded Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
     tag: 'Signature',
-    image: 'images/necklaces.jpg',
-    note: 'Crescent filigree motif accented with natural freshwater pearl drops.',
+    image: 'images/shri-radha-pendant.jpg',
+    note: 'Sparkling stone-studded Devanagari “श्री राधा” pendant in silver tone.',
     description:
-      'A delicate gold-toned pendant inspired by crescent heritage arches, finished with hand-strung freshwater pearls for graceful movement.',
+      'A luminous devotional pendant crafted with intricate stone-setting across classic Devanagari calligraphy reading “श्री राधा”. Designed for daily wear or heartfelt temple gifting.',
     specs: [
-      'Finish: Matte 22k gold-tone plating over brass',
-      'Accent: Natural freshwater seed pearls',
-      'Chain length: 18 in adjustable',
-      'Care: Store inside the included silk pouch',
+      'Craft: Fine stone-studded calligraphy finish',
+      'Metal: Silver jewellery finish',
+      'Bail: Smooth hinged top loop for chains',
+      'Availability: Ask on WhatsApp for weight & rate',
     ],
   },
   {
-    id: 'sculpted-jhumka-drops',
-    name: 'Sculpted Jhumka Drops',
-    category: 'Earrings',
-    price: 3600,
-    tag: 'Bestseller',
-    image: 'images/earrings.jpg',
-    note: 'Minimalist architectural bell drops ringed with tiny pearl beads.',
+    id: 'radhe-seva-balti-handle',
+    name: 'Pure Silver Radhe Seva Balti',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Pure Silver',
+    image: 'images/radhe-seva-balti.jpg',
+    note: 'Hand-hammered pure silver seva balti with floral rim & “राधे” medallion.',
     description:
-      'A modern reimagining of the classic Indian jhumka. Clean negative space keeps these drops remarkably light for effortless day-to-evening wear.',
+      'Elevate your Thakur Ji Seva with timeless grace. Featuring a delicately curved carrying handle, hand-hammered texture, floral embossing, and a central “राधे” crest.',
     specs: [
-      'Weight: Feather-light 11g per pair',
-      'Closure: Secure push-back stud',
-      'Accent: Hand-wired pearl border',
-      'Occasion: Festive, cocktail & everyday elegance',
+      'Material: Handcrafted pure silver',
+      'Detailing: Hammered body with embossed floral border',
+      'Emblem: Central “राधे” devotional medallion',
+      'Origin: Sri Ji Emporim, Atkhamba Bazar, Vrindavan',
     ],
   },
   {
-    id: 'hammered-kangan-stack',
-    name: 'Hammered Kangan Stack',
-    category: 'Bangles',
-    price: 4200,
-    tag: 'Small Batch',
-    image: 'images/bangles.jpg',
-    note: 'Set of five hand-textured bangles paired with a slender open cuff.',
+    id: 'radhe-seva-balti-vessel',
+    name: 'Hammered Silver Radhe Seva Tumbler',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Pure Silver',
+    image: 'images/radhe-seva-kalash.jpg',
+    note: 'Classic open-rim silver seva vessel engraved with “राधे” grace.',
     description:
-      'Subtle hammer facets catch soft daylight from every angle. Designed to be worn as a full stack or styled individually alongside a watch.',
+      'Bring devotional elegance to your home temple with this finely hammered silver vessel embossed with blossoming motifs and a serene “राधे” emblem.',
     specs: [
-      'Includes: 5 bangles + 1 adjustable open cuff',
-      'Texture: Hand-hammered satin luster',
-      'Sizes: 2.4, 2.6, and 2.8 available in-store',
-      'Packaging: Ivory linen keepsake box',
+      'Material: Handcrafted pure silver',
+      'Style: Fluted lower band & hammered mid-body',
+      'Use: Daily Thakur Ji Seva & festive puja',
+      'Availability: Multiple sizes on inquiry',
     ],
   },
   {
-    id: 'carnelian-moonstone-rings',
-    name: 'Solstice Gemstone Trio',
-    category: 'Rings',
-    price: 2950,
-    tag: 'New Arrival',
-    image: 'images/rings.jpg',
-    note: 'Bezel-set terracotta carnelian and luminous moonstone stacking rings.',
+    id: 'silver-puja-thali-set',
+    name: 'Engraved Silver Puja Thali Set',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Complete Set',
+    image: 'images/silver-puja-thali.jpg',
+    note: 'Ornate silver thali paired with matching engraved katori and glass.',
     description:
-      'Warm earthy carnelian meets cool iridescent moonstone in three slender handcrafted bands that stack harmoniously or shine solo.',
+      'A rich traditional puja thali featuring continuous floral swirl engraving around a central lotus medallion, paired with a matching bowl and tumbler.',
     specs: [
-      'Stones: Natural carnelian & rainbow moonstone',
-      'Setting: Smooth low-profile bezel',
-      'Band: Gently textured comfort fit',
-      'Sold as: Individual piece or curated trio',
+      'Includes: Engraved thali, katori & glass',
+      'Motif: Traditional floral jaal & central lotus',
+      'Finish: High-luster polished silver',
+      'Ideal for: Home temple, weddings & gifting',
     ],
   },
   {
-    id: 'heritage-polki-choker',
-    name: 'Heritage Polki Choker Set',
-    category: 'Bridal',
-    price: 18500,
-    tag: 'Bridal Edit',
-    image: 'images/bridal.jpg',
-    note: 'Antique matte gold choker with uncut polki stones and matching drops.',
+    id: 'silver-makar-bansuri',
+    name: 'Silver Makar Bansuri',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Artisan Piece',
+    image: 'images/silver-makar-bansuri.jpg',
+    note: 'Spiral-twisted silver devotional rod topped with an ornate Makar motif.',
     description:
-      'Crafted for modern brides seeking understated grandeur. Soft antique polish frames uncut polki-style stones bordered by luminous seed pearls.',
+      'Crafted with precision spiral fluting and crowned by a traditional engraved Makar head with hanging loop—a distinctive heirloom piece for temple seva.',
     specs: [
-      'Includes: Statement choker & matching earrings',
-      'Closure: Adjustable silk dori tie',
-      'Finish: Heirloom matte antique gold tone',
-      'Styling: Private bridal fitting available',
+      'Finish: Bright engraved silver craft',
+      'Stem: Hand-twisted rope pattern',
+      'Top Motif: Traditional Makar detailing',
+      'Custom sizes available on request',
     ],
   },
   {
-    id: 'botanical-hairpin-set',
-    name: 'Botanical Hairpin & Brooch',
-    category: 'Accessories',
-    price: 2450,
-    tag: 'Gift Ready',
-    image: 'images/accessories.jpg',
-    note: 'Floral pearl hairpin, sculptural gold brooch, and ivory silk pouch.',
+    id: 'silver-paduka-strap',
+    name: 'Engraved Silver Charan Paduka (Strap)',
+    category: 'Charan Paduka',
+    priceLabel: 'Price on Request',
+    tag: 'Handcrafted',
+    image: 'images/silver-paduka-strap.jpg',
+    note: 'Pair of sacred silver padukas with floral engraving and arched straps.',
     description:
-      'Thoughtful finishing touches crafted to elevate silk drapes, low buns, and festive ensembles—presented with our signature keepsake pouch.',
+      'Delicately patterned silver Charan Paduka featuring raised toe rings, cross straps, and recessed floral motifs on the heel—ideal for home altars.',
     specs: [
-      'Includes: Floral pin, brooch, pearl studs & pouch',
-      'Pouch fabric: Raw ivory silk-blend drawstring',
-      'Craft: Hand-twisted brass petals',
-      'Ideal for: Bridesmaid gifts & festive hampers',
+      'Includes: Matching pair (Left & Right)',
+      'Detailing: Chased floral & scroll engraving',
+      'Design: Traditional arched toe-strap form',
+      'Ideal for: Shringar & temple offerings',
+    ],
+  },
+  {
+    id: 'silver-paduka-floral',
+    name: 'Floral Embossed Charan Paduka',
+    category: 'Charan Paduka',
+    priceLabel: 'Price on Request',
+    tag: 'Handcrafted',
+    image: 'images/silver-paduka-floral.jpg',
+    note: 'Sculpted silver padukas accented with raised lotus-flower knobs.',
+    description:
+      'Traditional flat-base Charan Paduka richly embossed with leafy vine scrolls and raised floral toe studs for timeless devotional placement.',
+    specs: [
+      'Includes: Matching pair (Left & Right)',
+      'Accent: Raised floral knob on each piece',
+      'Pattern: Deep embossed vine & blossom motif',
+      'Care: Gentle wipe with soft dry cloth',
+    ],
+  },
+  {
+    id: 'kamdhenu-cow-calf',
+    name: 'Silver Kamdhenu Cow & Calf Idol',
+    category: 'Spiritual Decor',
+    priceLabel: 'Price on Request',
+    tag: 'Sacred Idol',
+    image: 'images/kamdhenu-idol.jpg',
+    note: 'Polished silver Kamdhenu figurine symbolizing abundance & grace.',
+    description:
+      'A serene, high-polish silver sculpture of Kamdhenu with her calf—cherished in Indian homes for auspiciousness, harmony, and heartfelt spiritual gifting.',
+    specs: [
+      'Subject: Kamdhenu cow & calf figurine',
+      'Finish: Mirror-polished silver',
+      'Placement: Home temple, office or gifting',
+      'Inquire on WhatsApp for weight options',
+    ],
+  },
+  {
+    id: 'silver-oval-dibbi',
+    name: 'Antique Engraved Silver Oval Dibbi',
+    category: 'Spiritual Decor',
+    priceLabel: 'Price on Request',
+    tag: 'Keepsake Box',
+    image: 'images/silver-dibbi.jpg',
+    note: 'Ornate oval silver box with embossed floral lid and beaded rim.',
+    description:
+      'A beautifully embossed oval silver keepsake box designed for storing sindoor, kumkum, chandan, small jewels, or cherished spiritual tokens.',
+    specs: [
+      'Shape: Classic oval fitted-lid box',
+      'Artwork: Deeply chased floral relief',
+      'Border: Traditional beaded & geometric trim',
+      'Use: Jewellery keepsake or puja kumkum box',
     ],
   },
 ];
 
 const GALLERY_ITEMS = [
   {
-    src: 'images/hero-jewelry.jpg',
-    alt: 'Layered gold necklace, sculptural earrings, and pearl bracelet on travertine',
-    caption: 'Signature Layered Collection',
+    src: 'images/sje-brand-card.png',
+    alt: 'Sri Ji Emporim official crest card — Atkhamba Bazar, Vrindavan',
+    caption: 'Sri Ji Emporim · Vrindavan',
     featured: true,
   },
   {
-    src: 'images/boutique.jpg',
-    alt: 'Sri Ji Emporim serene minimalist boutique interior',
-    caption: 'Inside the Boutique',
+    src: 'images/shri-radha-pendant.jpg',
+    alt: 'Shri Radha stone-studded devotional pendant',
+    caption: 'Shri Radha Pendant',
   },
   {
-    src: 'images/bridal.jpg',
-    alt: 'Antique gold polki bridal choker and earrings on cream stone',
-    caption: 'Modern Bridal Edit',
+    src: 'images/radhe-seva-balti.jpg',
+    alt: 'Handcrafted Pure Silver Radhe Seva Balti',
+    caption: 'Radhe Seva Balti',
   },
   {
-    src: 'images/earrings.jpg',
-    alt: 'Minimalist gold jhumka drop earrings with pearl accents',
-    caption: 'Sculpted Jhumkas',
+    src: 'images/silver-puja-thali.jpg',
+    alt: 'Engraved silver puja thali, katori and glass set',
+    caption: 'Silver Puja Thali Set',
   },
   {
-    src: 'images/rings.jpg',
-    alt: 'Handcrafted gold rings with carnelian and moonstone stones',
-    caption: 'Earth & Moonstone Rings',
+    src: 'images/kamdhenu-idol.jpg',
+    alt: 'Silver Kamdhenu cow and calf idol',
+    caption: 'Kamdhenu Silver Idol',
+  },
+  {
+    src: 'images/silver-paduka-strap.jpg',
+    alt: 'Engraved silver Charan Paduka pair with toe straps',
+    caption: 'Charan Paduka',
+  },
+  {
+    src: 'images/silver-dibbi.jpg',
+    alt: 'Antique engraved oval silver dibbi box',
+    caption: 'Silver Keepsake Dibbi',
   },
 ];
 
-const formatINR = (value) =>
-  new Intl.NumberFormat('en-IN', {
-    style: 'currency',
-    currency: 'INR',
-    maximumFractionDigits: 0,
-  }).format(value);
+const buildWhatsAppLink = (itemName) => {
+  const text = `Hello Sri Ji Emporim, I would like to know the weight, availability, and price for "${itemName}".`;
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+};
 
 // State
 let activeCategory = 'All';
 let searchQuery = '';
-let sortMode = 'featured';
 let currentLightboxIndex = 0;
 let activeModalProduct = null;
 
@@ -154,11 +215,11 @@ let activeModalProduct = null;
 const catalogGrid = document.getElementById('catalog-grid');
 const filterTabs = document.querySelectorAll('.filter-tab');
 const searchInput = document.getElementById('catalog-search');
-const sortSelect = document.getElementById('catalog-sort');
 const galleryGrid = document.getElementById('gallery-grid');
 
 const productModal = document.getElementById('product-modal');
 const productModalClose = document.getElementById('product-modal-close');
+const modalWhatsappBtn = document.getElementById('modal-whatsapp-btn');
 const modalInquireBtn = document.getElementById('modal-inquire-btn');
 
 const lightboxModal = document.getElementById('lightbox-modal');
@@ -180,7 +241,7 @@ const formFeedback = document.getElementById('form-feedback');
 function getFilteredItems() {
   const query = searchQuery.trim().toLowerCase();
 
-  let items = CATALOG_ITEMS.filter((item) => {
+  return CATALOG_ITEMS.filter((item) => {
     const matchesCategory = activeCategory === 'All' || item.category === activeCategory;
     const matchesSearch =
       !query ||
@@ -189,14 +250,6 @@ function getFilteredItems() {
       item.note.toLowerCase().includes(query);
     return matchesCategory && matchesSearch;
   });
-
-  if (sortMode === 'price-asc') {
-    items = [...items].sort((a, b) => a.price - b.price);
-  } else if (sortMode === 'price-desc') {
-    items = [...items].sort((a, b) => b.price - a.price);
-  }
-
-  return items;
 }
 
 function renderCatalog() {
@@ -205,7 +258,7 @@ function renderCatalog() {
   if (!items.length) {
     catalogGrid.innerHTML = `
       <div class="empty-state">
-        <p>No pieces matched your filter. Try clearing your search or selecting <strong>All</strong>.</p>
+        <p>No items matched your filter. Try clearing your search or selecting <strong>All</strong>.</p>
       </div>
     `;
     return;
@@ -224,7 +277,7 @@ function renderCatalog() {
           <h3 class="product-name">${item.name}</h3>
           <p class="product-note">${item.note}</p>
           <div class="product-footer">
-            <span class="product-price">${formatINR(item.price)}</span>
+            <span class="product-price">${item.priceLabel}</span>
             <button
               type="button"
               class="product-view-btn"
@@ -273,11 +326,6 @@ searchInput.addEventListener('input', (e) => {
   renderCatalog();
 });
 
-sortSelect.addEventListener('change', (e) => {
-  sortMode = e.target.value;
-  renderCatalog();
-});
-
 /* ==========================================================================
    Product Quick View Modal
    ========================================================================== */
@@ -287,11 +335,13 @@ function openProductModal(product) {
   document.getElementById('modal-product-img').alt = product.name;
   document.getElementById('modal-product-category').textContent = product.category;
   document.getElementById('modal-product-title').textContent = product.name;
-  document.getElementById('modal-product-price').textContent = formatINR(product.price);
+  document.getElementById('modal-product-price').textContent = product.priceLabel;
   document.getElementById('modal-product-desc').textContent = product.description;
 
   const specsList = document.getElementById('modal-product-specs');
   specsList.innerHTML = product.specs.map((spec) => `<li>• ${spec}</li>`).join('');
+
+  modalWhatsappBtn.href = buildWhatsAppLink(product.name);
 
   productModal.classList.add('open');
   productModal.setAttribute('aria-hidden', 'false');
@@ -313,8 +363,11 @@ modalInquireBtn.addEventListener('click', () => {
   if (!activeModalProduct) return;
   const topicSelect = document.getElementById('contact-topic');
   const messageBox = document.getElementById('contact-message');
-  topicSelect.value = 'Product Availability';
-  messageBox.value = `Hello Sri Ji Emporim, I would love to inquire about the "${activeModalProduct.name}" (${formatINR(activeModalProduct.price)}). Is it currently available in-store?`;
+  topicSelect.value =
+    activeModalProduct.category === 'Jewellery'
+      ? 'Jewellery & Pendants'
+      : activeModalProduct.category;
+  messageBox.value = `Hello Sri Ji Emporim, I would like to inquire about "${activeModalProduct.name}". Please share availability, weight, and price.`;
   closeProductModal();
   document.getElementById('visit').scrollIntoView({ behavior: 'smooth' });
   setTimeout(() => document.getElementById('contact-name').focus(), 450);
@@ -404,11 +457,12 @@ navLinks.querySelectorAll('a').forEach((link) => {
 });
 
 /* ==========================================================================
-   Contact Form Validation & Feedback
+   Contact Form -> Opens Real Pre-filled WhatsApp Inquiry
    ========================================================================== */
 contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const name = document.getElementById('contact-name').value.trim();
+  const phone = document.getElementById('contact-phone').value.trim();
   const email = document.getElementById('contact-email').value.trim();
   const topic = document.getElementById('contact-topic').value;
   const message = document.getElementById('contact-message').value.trim();
@@ -428,7 +482,21 @@ contactForm.addEventListener('submit', (e) => {
     return;
   }
 
-  formFeedback.textContent = `Thank you, ${name}. Your "${topic}" inquiry has been noted — our boutique team will reach out to ${email} shortly.`;
+  const waText = [
+    `Hello Sri Ji Emporim,`,
+    `Name: ${name}`,
+    phone ? `Phone: ${phone}` : '',
+    `Email: ${email}`,
+    `Topic: ${topic}`,
+    `Message: ${message}`,
+  ]
+    .filter(Boolean)
+    .join('\n');
+
+  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
+  window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+  formFeedback.textContent = `Thank you, ${name}. WhatsApp is opening with your "${topic}" inquiry for +91 99979 47888.`;
   formFeedback.classList.add('success');
   contactForm.reset();
 });
