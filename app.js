@@ -295,6 +295,176 @@ const CATALOG_ITEMS = [
       'Ask on WhatsApp for diameter & weight',
     ],
   },
+  {
+    id: 'silver-heart-mor-pankh',
+    name: 'Silver Heart Mor Pankh Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Pure Silver',
+    image: 'images/silver-heart-mor-pankh.jpg',
+    note: 'Openwork polished silver peacock feather pendant with a central heart.',
+    description:
+      'A graceful modern-devotional silhouette inspired by Lord Krishna’s Mor Pankh (peacock feather). Delicate flowing silver lines sweep around a serene open heart motif—lightweight and meaningful for everyday wear.',
+    specs: [
+      'Material: High-polish pure silver finish',
+      'Motif: Peacock feather (Mor Pankh) with heart center',
+      'Bail: Smooth tapered mirror-finish loop',
+      'Ideal for: Daily wear & thoughtful Vrindavan gifting',
+    ],
+  },
+  {
+    id: 'silver-radha-flute-pendant',
+    name: 'Silver Radha Flute & Mor Pankh Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Enamel Silver',
+    image: 'images/silver-radha-flute-pendant.jpg',
+    note: 'Devanagari “राधा” silver pendant beneath a flute & vibrant enamel feather.',
+    description:
+      'Crafted in gleaming silver, this sacred pendant pairs crisp Devanagari “राधा” lettering beneath a miniature bansuri (flute) crowned with a vividly enameled peacock feather eye in emerald, gold, and royal blue.',
+    specs: [
+      'Craft: Polished silver with vibrant meenakari enamel',
+      'Inscription: Devanagari “राधा” (Radha)',
+      'Motif: Miniature bansuri & peacock feather crest',
+      'Availability: Ask on WhatsApp for weight & rate',
+    ],
+  },
+  {
+    id: 'silver-krishna-flute-pendant',
+    name: 'Silver Krishna Flute & Mor Pankh Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Enamel Silver',
+    image: 'images/silver-krishna-flute-pendant.jpg',
+    note: 'Devanagari “कृष्णा” silver pendant with carved flute & peacock feather.',
+    description:
+      'A beloved Vrindavan keepsake combining sculpted “कृष्णा” script with a finely detailed bansuri and feathered Mor Pankh accent finished in rich emerald, amber, and sapphire enamel tones.',
+    specs: [
+      'Craft: Mirror-bright silver with hand-filled enamel',
+      'Inscription: Devanagari “कृष्णा” (Krishna)',
+      'Motif: Sculpted flute & feathered Mor Pankh',
+      'Matching pair available with the Radha pendant',
+    ],
+  },
+  {
+    id: 'silver-radhakrishna-flute-pendant',
+    name: 'Silver Radha-Krishna Peacock Flute Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Signature',
+    image: 'images/silver-radhakrishna-flute-pendant.jpg',
+    note: '“राधाकृष्ण” silver pendant with beaded peacock head, stone eye & enamel plume.',
+    description:
+      'An expressive statement devotional pendant uniting “राधाकृष्ण” calligraphy along a studded flute ending in a sculpted peacock head with a sparkling white stone eye and glowing enameled feather.',
+    specs: [
+      'Inscription: Devanagari “राधाकृष्ण” (Radha-Krishna)',
+      'Accents: Sparkling stone eye, beaded neck & enamel plume',
+      'Finish: High-luster polished silver',
+      'Origin: Sri Ji Emporium, Atkhamba Bazar, Vrindavan',
+    ],
+  },
+  {
+    id: 'silver-shri-tilak-pendant',
+    name: 'Silver Shri Stone-Studded Mor Pankh Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Stone Studded',
+    image: 'images/silver-shri-tilak-pendant.jpg',
+    note: 'Sacred “श्री” silver pendant lined with shimmering stones & peacock feather.',
+    description:
+      'Inspired by the auspicious “श्री” tilak symbolizing prosperity and devotion. Its vertical spine sparkles with precision-set white stones, crowned by a luminous enameled Mor Pankh crest.',
+    specs: [
+      'Inscription: Auspicious “श्री” (Shri) motif',
+      'Setting: Row of sparkling white stones along stem',
+      'Top Accent: Emerald, saffron & blue enamel feather',
+      'Ideal for: Daily devotional wear & auspicious gifts',
+    ],
+  },
+  {
+    id: 'gold-radhakrishna-embrace-pendant',
+    name: 'Gold Radha-Krishna Bansuri Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Gold Craft',
+    image: 'images/gold-radhakrishna-embrace-pendant.jpg',
+    note: 'Sculpted gold Radha-Krishna pendant with green enamel & diamond-like border.',
+    description:
+      'Divine beauty for every occasion. This sculptural gold pendant portrays Lord Krishna playing the flute beside Radha Rani, accented with emerald-green enamel, crimson mukut stones, and a shimmering white-stone base border.',
+    specs: [
+      'Finish: Rich satin & bright gold craftsmanship',
+      'Accents: Green enamel saree, ruby & white stone border',
+      'Subject: Shri Radha-Krishna with bansuri',
+      'Inquire on WhatsApp for gold purity, weight & price',
+    ],
+  },
+  {
+    id: 'gold-radhakrishna-cow-pendant',
+    name: 'Gold Radha-Krishna with Kamdhenu Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Heritage Gold',
+    image: 'images/gold-radhakrishna-cow-pendant.jpg',
+    note: 'Traditional embossed gold pendant depicting Radha-Krishna beside Kamdhenu.',
+    description:
+      'Divine blessings always with you. Deeply embossed in lustrous yellow gold, this heirloom pendant captures Lord Krishna playing his flute with Radha Rani and sacred Kamdhenu framed beneath an ornate halo.',
+    specs: [
+      'Craft: Fine deep-relief temple embossing',
+      'Subject: Radha-Krishna & sacred Kamdhenu cow',
+      'Bail: Sturdy wide triangular gold loop',
+      'Ideal for: Heirloom wear, weddings & auspicious gifting',
+    ],
+  },
+  {
+    id: 'silver-emerald-butterfly-ring',
+    name: 'Silver Green-Gold Enamel Butterfly Ring',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Designer Ring',
+    image: 'images/silver-emerald-butterfly-ring.jpg',
+    note: 'Contemporary silver ring with dual-tone enamel wings & pear-cut stone.',
+    description:
+      'Delicate modern elegance crafted for everyday charm and festive flair. Luminous silver curves frame vibrant emerald-to-gold gradient enamel butterfly wings finished with shimmering round accents and a pear-cut drop stone.',
+    specs: [
+      'Finish: Polished silver with shaded green-gold enamel',
+      'Stones: Sparkling round accents & pear-cut solitaire',
+      'Style: Open asymmetric butterfly wing silhouette',
+      'Ask on WhatsApp for available ring sizes & price',
+    ],
+  },
+  {
+    id: 'thakur-ji-blue-shringar-set',
+    name: 'Royal Blue Stone Thakur Ji Shringar Set',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Complete Set',
+    image: 'images/thakur-ji-blue-shringar-set.jpg',
+    note: 'Coordinated shringar set with mukut, peacock bansuri, bangles & necklace.',
+    description:
+      'Dress Thakur Ji / Laddu Gopal Ji in radiant royal splendor. This complete silver-tone shringar suite pairs sapphire-blue pear stones with glittering white crystals across a crown (mukut), peacock-head flute, pair of kangan bangles, and floral haar necklace.',
+    specs: [
+      'Includes: Mukut (crown), Bansuri, 2 Kangan bangles & Necklace',
+      'Stones: Deep sapphire-blue pear cuts & clear white crystals',
+      'Craft: Silver-tone fine prong setting',
+      'Sizes available for different Thakur Ji vigrah sizes',
+    ],
+  },
+  {
+    id: 'silver-thakur-ji-sinhasan',
+    name: 'Silver Meenakari Thakur Ji Grand Sinhasan',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Signature Seva',
+    image: 'images/silver-thakur-ji-sinhasan.jpg',
+    note: 'Handcrafted silver aasan with colorful meenakari arch & spiral armrests.',
+    description:
+      'Chhote Thakur Ji ka Bada Aasan — crafted with devotion in Vrindavan. This royal silver sinhasan features an intricately pierced gallery rail, graceful spiral armrests, engraved floral seat, and a scalloped backrest accented in crimson, emerald, and saffron meenakari enamel.',
+    specs: [
+      'Material: Handcrafted pure silver frame & engraved seat',
+      'Artwork: Multi-color floral meenakari arch backrest',
+      'Design: Openwork lattice side rails & curled armrests',
+      'Origin: From Vrindavan with love — custom sizes available',
+    ],
+  },
 ];
 
 const GALLERY_ITEMS = [
@@ -305,14 +475,34 @@ const GALLERY_ITEMS = [
     featured: true,
   },
   {
-    src: 'images/gold-krishna-pendant.jpg',
-    alt: 'Gold Murli Manohar Krishna embossed devotional pendant',
-    caption: 'Gold Krishna Pendant',
+    src: 'images/silver-thakur-ji-sinhasan.jpg',
+    alt: 'Silver meenakari Thakur Ji grand sinhasan aasan from Sri Ji Emporium',
+    caption: 'Silver Meenakari Sinhasan',
   },
   {
-    src: 'images/silver-lakshmi-pendant.jpg',
-    alt: 'Oxidized silver Maa Lakshmi lotus pendant',
-    caption: 'Silver Lakshmi Pendant',
+    src: 'images/thakur-ji-blue-shringar-set.jpg',
+    alt: 'Royal blue stone Thakur Ji shringar set with mukut, bansuri, bangles and necklace',
+    caption: 'Royal Blue Shringar Set',
+  },
+  {
+    src: 'images/silver-radhakrishna-flute-pendant.jpg',
+    alt: 'Silver Radha-Krishna peacock flute enamel pendant',
+    caption: 'Radha-Krishna Flute Pendant',
+  },
+  {
+    src: 'images/gold-radhakrishna-embrace-pendant.jpg',
+    alt: 'Gold Radha-Krishna bansuri pendant with green enamel and stones',
+    caption: 'Gold Radha-Krishna Pendant',
+  },
+  {
+    src: 'images/silver-emerald-butterfly-ring.jpg',
+    alt: 'Silver emerald and gold enamel butterfly ring with pear-cut stone',
+    caption: 'Enamel Butterfly Ring',
+  },
+  {
+    src: 'images/silver-shri-tilak-pendant.jpg',
+    alt: 'Silver Shri stone-studded Mor Pankh pendant',
+    caption: 'Shri Mor Pankh Pendant',
   },
   {
     src: 'images/gopal-ji-payal.jpg',
@@ -323,26 +513,6 @@ const GALLERY_ITEMS = [
     src: 'images/silver-jhariji.jpg',
     alt: 'Pure silver spouted Jhariji puja kalash',
     caption: 'Silver Jhariji',
-  },
-  {
-    src: 'images/silver-arch-diya.jpg',
-    alt: 'Engraved silver arched puja diya',
-    caption: 'Silver Arched Diya',
-  },
-  {
-    src: 'images/lakshmi-narayan-idol.jpg',
-    alt: 'Silver Sheshnag Lakshmi-Narayan sacred idol',
-    caption: 'Lakshmi-Narayan Idol',
-  },
-  {
-    src: 'images/silver-lotus-singhasan.jpg',
-    alt: 'Handcrafted silver lotus singhasan pedestal',
-    caption: 'Lotus Singhasan',
-  },
-  {
-    src: 'images/shri-radha-pendant.jpg',
-    alt: 'Shri Radha stone-studded devotional pendant',
-    caption: 'Shri Radha Pendant',
   },
 ];
 

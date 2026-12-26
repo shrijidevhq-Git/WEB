@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrijidevhq-git.github.io/WEB/sitemap.xml
