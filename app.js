@@ -159,6 +159,142 @@ const CATALOG_ITEMS = [
       'Use: Jewellery keepsake or puja kumkum box',
     ],
   },
+  {
+    id: 'gold-krishna-pendant',
+    name: 'Gold Murli Manohar Krishna Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Gold Craft',
+    image: 'images/gold-krishna-pendant.jpg',
+    note: 'Intricately embossed gold pendant depicting Lord Krishna playing the flute.',
+    description:
+      'A rich traditional temple-style gold pendant showcasing Lord Krishna with his flute amid finely sculpted motifs, topped with a beaded bail loop.',
+    specs: [
+      'Craft: Deep antique-finish embossed gold work',
+      'Subject: Murli Manohar (Shri Krishna)',
+      'Bail: Decorative beaded hanging loop',
+      'Availability: Inquire on WhatsApp for weight & rate',
+    ],
+  },
+  {
+    id: 'silver-lakshmi-pendant',
+    name: 'Silver Maa Lakshmi Lotus Pendant',
+    category: 'Jewellery',
+    priceLabel: 'Price on Request',
+    tag: 'Pure Silver',
+    image: 'images/silver-lakshmi-pendant.jpg',
+    note: 'Oxidized silver pendant of Goddess Lakshmi seated on a blooming lotus.',
+    description:
+      'Finely sculpted oxidized silver pendant portraying Maa Lakshmi holding lotuses and radiating blessings—crafted for auspicious daily wear and festive gifting.',
+    specs: [
+      'Material: Handcrafted oxidized silver',
+      'Motif: Maa Lakshmi seated on lotus pedestal',
+      'Bail: Polished tapered silver loop',
+      'Availability: Ask on WhatsApp for current price',
+    ],
+  },
+  {
+    id: 'silver-arch-diya',
+    name: 'Engraved Silver Arched Puja Diya',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Pure Silver',
+    image: 'images/silver-arch-diya.jpg',
+    note: 'Ornate silver aarti diya with lotus-petal rim and curved floral handle.',
+    description:
+      'Traditional craftsmanship for a brighter tomorrow. This sculpted silver puja diya combines a scalloped lotus oil bowl with a gracefully arched, hand-chased handle.',
+    specs: [
+      'Finish: High-detail engraved silver finish',
+      'Design: Scalloped bowl with ergonomic curved arch',
+      'Use: Daily aarti, home temple & festive gifting',
+      'Origin: Sri Ji Emporium, Atkhamba Bazar, Vrindavan',
+    ],
+  },
+  {
+    id: 'gopal-ji-payal',
+    name: 'Pure Silver 925 Gopal Ji Payal',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: '925 Silver',
+    image: 'images/gopal-ji-payal.jpg',
+    note: 'Pair of pure 925 silver anklets crafted for Gopal Ji with sweet ghungroos.',
+    description:
+      'Delicate traditional anklets made especially for Laddu Gopal Ji / Thakur Ji, finished with dainty silver ghungroo bells that create a gentle devotional chime.',
+    specs: [
+      'Purity: Pure Silver 925',
+      'Made for: Gopal Ji / Thakur Ji shringar',
+      'Detail: Traditional ghungroo bell clusters',
+      'Multiple sizes available on inquiry',
+    ],
+  },
+  {
+    id: 'silver-jhariji',
+    name: 'Pure Silver Jhariji (Spouted Kalash)',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Pure Silver',
+    image: 'images/silver-jhariji.jpg',
+    note: 'Mirror-polished silver spouted kalash with crisp banded lathe lines.',
+    description:
+      'An essential vessel for Thakur Ji abhishek and daily seva. Crafted with a flared rim, long slender pouring spout, stable pedestal base, and luminous mirror polish.',
+    specs: [
+      'Material: Pure silver vessel',
+      'Finish: Mirror polish with fine concentric bands',
+      'Form: Traditional spouted Jhariji design',
+      'Inquire on WhatsApp for capacity & weight',
+    ],
+  },
+  {
+    id: 'silver-katori-spoon',
+    name: 'Silver Bhog Katori & Engraved Spoon',
+    category: 'Thakur Ji Seva',
+    priceLabel: 'Price on Request',
+    tag: 'Seva Set',
+    image: 'images/silver-katori-spoon.jpg',
+    note: 'Polished silver bhog bowl paired with a delicately engraved matching spoon.',
+    description:
+      'A classic minimalist offering set ideal for daily bhog seva, prasad, or auspicious baby & wedding gifting—featuring fine parallel bands on the bowl and floral handle work.',
+    specs: [
+      'Includes: Silver katori (bowl) & engraved spoon',
+      'Finish: Smooth mirror-bright silver',
+      'Use: Thakur Ji bhog seva & sacred gifting',
+      'Available in custom gram weights',
+    ],
+  },
+  {
+    id: 'lakshmi-narayan-idol',
+    name: 'Silver Sheshnag Lakshmi-Narayan Idol',
+    category: 'Spiritual Decor',
+    priceLabel: 'Price on Request',
+    tag: 'Sacred Idol',
+    image: 'images/lakshmi-narayan-idol.jpg',
+    note: 'Detailed antique-finish silver idol under a sculpted Sheshnag canopy.',
+    description:
+      'An auspicious centerpiece featuring Lord Vishnu and Goddess Lakshmi seated beneath the protective hood of Sheshnag, richly detailed for your home mandir.',
+    specs: [
+      'Subject: Lakshmi-Narayan on Sheshnag',
+      'Finish: Antique oxidized silver detailing',
+      'Accent: Traditional red tilak highlights',
+      'Ideal for: Home temple, Diwali & housewarming',
+    ],
+  },
+  {
+    id: 'silver-lotus-singhasan',
+    name: 'Silver Lotus Singhasan (Chowki)',
+    category: 'Spiritual Decor',
+    priceLabel: 'Price on Request',
+    tag: 'Handcrafted',
+    image: 'images/silver-lotus-singhasan.jpg',
+    note: 'Double-layer sculpted lotus petal silver pedestal for Thakur Ji.',
+    description:
+      'A regal round silver pedestal ringed by intricately grooved lotus petals and a textured central seat—beautifully crafted for elevating your home deity.',
+    specs: [
+      'Design: Multi-tiered blooming lotus petals',
+      'Surface: Hand-punched textured central seat',
+      'Finish: Antique silver highlighting petal lines',
+      'Ask on WhatsApp for diameter & weight',
+    ],
+  },
 ];
 
 const GALLERY_ITEMS = [
@@ -169,34 +305,44 @@ const GALLERY_ITEMS = [
     featured: true,
   },
   {
+    src: 'images/gold-krishna-pendant.jpg',
+    alt: 'Gold Murli Manohar Krishna embossed devotional pendant',
+    caption: 'Gold Krishna Pendant',
+  },
+  {
+    src: 'images/silver-lakshmi-pendant.jpg',
+    alt: 'Oxidized silver Maa Lakshmi lotus pendant',
+    caption: 'Silver Lakshmi Pendant',
+  },
+  {
+    src: 'images/gopal-ji-payal.jpg',
+    alt: 'Pure silver 925 Gopal Ji ghungroo payal pair',
+    caption: 'Gopal Ji 925 Silver Payal',
+  },
+  {
+    src: 'images/silver-jhariji.jpg',
+    alt: 'Pure silver spouted Jhariji puja kalash',
+    caption: 'Silver Jhariji',
+  },
+  {
+    src: 'images/silver-arch-diya.jpg',
+    alt: 'Engraved silver arched puja diya',
+    caption: 'Silver Arched Diya',
+  },
+  {
+    src: 'images/lakshmi-narayan-idol.jpg',
+    alt: 'Silver Sheshnag Lakshmi-Narayan sacred idol',
+    caption: 'Lakshmi-Narayan Idol',
+  },
+  {
+    src: 'images/silver-lotus-singhasan.jpg',
+    alt: 'Handcrafted silver lotus singhasan pedestal',
+    caption: 'Lotus Singhasan',
+  },
+  {
     src: 'images/shri-radha-pendant.jpg',
     alt: 'Shri Radha stone-studded devotional pendant',
     caption: 'Shri Radha Pendant',
-  },
-  {
-    src: 'images/radhe-seva-balti.jpg',
-    alt: 'Handcrafted Pure Silver Radhe Seva Balti',
-    caption: 'Radhe Seva Balti',
-  },
-  {
-    src: 'images/silver-puja-thali.jpg',
-    alt: 'Engraved silver puja thali, katori and glass set',
-    caption: 'Silver Puja Thali Set',
-  },
-  {
-    src: 'images/kamdhenu-idol.jpg',
-    alt: 'Silver Kamdhenu cow and calf idol',
-    caption: 'Kamdhenu Silver Idol',
-  },
-  {
-    src: 'images/silver-paduka-strap.jpg',
-    alt: 'Engraved silver Charan Paduka pair with toe straps',
-    caption: 'Charan Paduka',
-  },
-  {
-    src: 'images/silver-dibbi.jpg',
-    alt: 'Antique engraved oval silver dibbi box',
-    caption: 'Silver Keepsake Dibbi',
   },
 ];
 
