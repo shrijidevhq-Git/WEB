@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sri Ji Emporim — Fine Jewelry &amp; Curated Accessories</title>
+    <meta
+      name="description"
+      content="Discover handcrafted jewelry and timeless accessories at Sri Ji Emporim. Explore curated necklaces, jhumkas, hammered bangles, gemstone rings, bridal sets, and visit our minimalist boutique."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Header -->
+    <header class="site-header" id="top">
+      <div class="container nav-inner">
+        <a href="#top" class="brand-mark" aria-label="Sri Ji Emporim home">
+          <span class="brand-name">Sri Ji Emporim</span>
+          <span class="brand-tagline">Jewelry &amp; Accessories</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#visit" class="nav-cta">Visit Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">Curated Fine Adornment</span>
+            <h1 class="hero-title" id="hero-heading">
+              Quiet elegance, <em>crafted</em> for every chapter.
+            </h1>
+            <p class="hero-description">
+              Welcome to Sri Ji Emporim — a modern boutique celebrating
+              handcrafted Indian jewelry, freshwater pearls, sculptural gold
+              silhouettes, and thoughtful everyday accessories.
+            </p>
+            <div class="hero-actions">
+              <a href="#collections" class="btn btn-primary" id="hero-explore-btn">
+                Explore Collection
+              </a>
+              <a href="#visit" class="btn-text" id="hero-visit-btn">
+                Visit the Boutique &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-image-frame">
+              <img
+                src="images/hero-jewelry.jpg"
+                alt="Handcrafted layered gold necklace, sculptural drop earrings, and pearl bracelet on warm travertine stone at Sri Ji Emporim"
+              />
+            </div>
+            <div class="hero-caption">
+              <span>Signature Edition · 2026</span>
+              <span>Small-batch handcrafted finishes</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Highlights Strip -->
+      <section class="highlights-strip" aria-label="Boutique highlights">
+        <div class="container highlights-grid">
+          <div class="highlight-item">
+            <span class="highlight-title">Artisan Crafted</span>
+            <span class="highlight-text">Hand-finished details inspired by heritage forms.</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">Curated Small Batches</span>
+            <span class="highlight-text">Select quantities for enduring individuality.</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">Thoughtful Gifting</span>
+            <span class="highlight-text">Complimentary ivory silk pouch &amp; box wrapping.</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">Personal Styling</span>
+            <span class="highlight-text">Private bridal &amp; festive appointments in-store.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Catalog / Showcase -->
+      <section class="catalog-section" id="collections" aria-labelledby="catalog-heading">
+        <div class="container">
+          <div class="catalog-header reveal">
+            <div>
+              <span class="eyebrow">The Collection</span>
+              <h2 class="section-title" id="catalog-heading">
+                Timeless pieces &amp; accessories
+              </h2>
+              <p class="section-subtitle">
+                Browse our signature showcase by category. Select any piece to
+                view craftsmanship details or send a quick boutique inquiry.
+              </p>
+            </div>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="filter-tabs" role="tablist" aria-label="Filter jewelry by category" id="filter-tabs">
+              <button class="filter-tab active" data-category="All" role="tab" aria-selected="true" type="button">
+                All
+              </button>
+              <button class="filter-tab" data-category="Necklaces" role="tab" aria-selected="false" type="button">
+                Necklaces
+              </button>
+              <button class="filter-tab" data-category="Earrings" role="tab" aria-selected="false" type="button">
+                Earrings
+              </button>
+              <button class="filter-tab" data-category="Bangles" role="tab" aria-selected="false" type="button">
+                Bangles
+              </button>
+              <button class="filter-tab" data-category="Rings" role="tab" aria-selected="false" type="button">
+                Rings
+              </button>
+              <button class="filter-tab" data-category="Bridal" role="tab" aria-selected="false" type="button">
+                Bridal
+              </button>
+              <button class="filter-tab" data-category="Accessories" role="tab" aria-selected="false" type="button">
+                Accessories
+              </button>
+            </div>
+
+            <div class="search-sort-group">
+              <label for="catalog-search" class="sr-only">Search pieces</label>
+              <input
+                type="search"
+                id="catalog-search"
+                class="control-input"
+                placeholder="Search pieces…"
+                aria-label="Search jewelry pieces"
+              />
+              <label for="catalog-sort" class="sr-only">Sort pieces</label>
+              <select id="catalog-sort" class="control-input" aria-label="Sort catalog">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="catalog-grid" id="catalog-grid" aria-live="polite">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us / Heritage Story -->
+      <section class="story-section" id="story" aria-labelledby="story-heading">
+        <div class="container story-grid">
+          <div class="story-image-wrap reveal">
+            <img
+              src="images/boutique.jpg"
+              alt="Inside the Sri Ji Emporim boutique featuring soft plaster arches, pale oak counters, and warm daylight"
+            />
+          </div>
+
+          <div class="story-copy reveal">
+            <span class="eyebrow">Our Story</span>
+            <h2 class="section-title" id="story-heading">
+              Rooted in warmth, designed for today.
+            </h2>
+            <p class="story-text">
+              Born from a love for understated artistry and enduring Indian
+              craftsmanship, <strong>Sri Ji Emporim</strong> was created as a
+              calm space where timeless jewelry meets contemporary ease.
+            </p>
+            <p class="story-text">
+              We partner closely with skilled karigars and small studios to
+              curate lightweight gold-toned silhouettes, luminous freshwater
+              pearls, semi-precious stones, and heirloom-inspired bridal sets
+              that feel effortless from morning gatherings to grand celebrations.
+            </p>
+
+            <div class="story-pillars">
+              <div>
+                <div class="pillar-value">100%</div>
+                <div class="pillar-label">Hand-inspected finishes</div>
+              </div>
+              <div>
+                <div class="pillar-value">6</div>
+                <div class="pillar-label">Signature categories</div>
+              </div>
+              <div>
+                <div class="pillar-value">1:1</div>
+                <div class="pillar-label">In-boutique styling care</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lookbook Gallery -->
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+        <div class="container">
+          <div class="gallery-header reveal">
+            <span class="eyebrow">Visual Journal</span>
+            <h2 class="section-title" id="gallery-heading">From the gallery</h2>
+            <p class="section-subtitle">
+              A closer look at textures, stones, and quiet light inside Sri Ji
+              Emporim. Click any image to view full screen.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews / Testimonials -->
+      <section class="reviews-section" id="reviews" aria-labelledby="reviews-heading">
+        <div class="container">
+          <div class="reviews-header reveal">
+            <span class="eyebrow">Kind Words</span>
+            <h2 class="section-title" id="reviews-heading">
+              Cherished by our patrons
+            </h2>
+            <p class="section-subtitle">
+              Reflections from shoppers and brides who discovered their favorite
+              pieces at Sri Ji Emporim.
+            </p>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card reveal">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="review-quote">
+                  “The sculptural pearl jhumkas feel feather-light and looked
+                  effortless with my silk saree. Every detail felt so refined.”
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="review-name">Ananya Sharma</div>
+                <div class="review-meta">Verified Boutique Patron</div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="review-quote">
+                  “I found my wedding reception choker here without feeling
+                  overwhelmed. The calm atmosphere and warm guidance made all
+                  the difference.”
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="review-name">Meera Krishnan</div>
+                <div class="review-meta">Bridal Appointment Guest</div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <div>
+                <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="review-quote">
+                  “Picked up hammered bangles and a gift pouch for my sister’s
+                  birthday. Packaging was minimalist and genuinely luxurious.”
+                </p>
+              </div>
+              <div class="review-author">
+                <div class="review-name">Rohan Malhotra</div>
+                <div class="review-meta">Returning Customer</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit Us: Location, Opening Hours & Contact Form -->
+      <section class="contact-section" id="visit" aria-labelledby="visit-heading">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Visit the Boutique</span>
+            <h2 class="section-title" id="visit-heading">
+              Experience Sri Ji Emporim in person
+            </h2>
+            <p class="section-subtitle">
+              Drop in to explore the latest arrivals, request a custom gift set,
+              or book a relaxed styling consultation.
+            </p>
+
+            <div class="info-list">
+              <div class="info-block">
+                <h3>Address</h3>
+                <p>
+                  Shop No. 14, Heritage Arcade<br />
+                  Main Market Road, Your City, India
+                </p>
+              </div>
+
+              <div class="info-block">
+                <h3>Contact</h3>
+                <p>
+                  Phone: +91 98765 43210<br />
+                  Email: hello@srijiemporim.com
+                </p>
+              </div>
+
+              <div class="info-block">
+                <h3>Opening Hours</h3>
+                <table class="hours-table" aria-label="Store opening hours">
+                  <tbody>
+                    <tr>
+                      <td>Monday – Saturday</td>
+                      <td>10:30 AM – 8:00 PM</td>
+                    </tr>
+                    <tr>
+                      <td>Sunday</td>
+                      <td>11:30 AM – 6:30 PM</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>Send an Inquiry</h3>
+            <p>
+              Ask about availability, custom bridal pairing, or gifting orders.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="contact-phone">Phone / WhatsApp</label>
+                  <input
+                    type="tel"
+                    id="contact-phone"
+                    name="phone"
+                    placeholder="+91 98765 43210"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-topic">Interested In</label>
+                <select id="contact-topic" name="topic">
+                  <option value="General Inquiry">General Boutique Inquiry</option>
+                  <option value="Product Availability">Product Availability</option>
+                  <option value="Bridal Styling">Bridal Styling Appointment</option>
+                  <option value="Gift Orders">Festive &amp; Gift Orders</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  placeholder="Tell us which piece caught your eye or when you plan to visit…"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="width: 100%">
+                Send Message
+              </button>
+
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="brand-name">Sri Ji Emporim</span>
+            <p>
+              Modern minimalist boutique offering handcrafted jewelry, luminous
+              pearls, and curated everyday accessories.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#collections">Collections</a></li>
+              <li><a href="#story">Our Story</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#reviews">Reviews</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#collections" data-quick-filter="Necklaces">Necklaces</a></li>
+              <li><a href="#collections" data-quick-filter="Earrings">Earrings</a></li>
+              <li><a href="#collections" data-quick-filter="Bangles">Bangles &amp; Cuffs</a></li>
+              <li><a href="#collections" data-quick-filter="Bridal">Bridal Sets</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Visit</h4>
+            <ul>
+              <li>Shop No. 14, Heritage Arcade</li>
+              <li>Mon–Sat · 10:30 AM – 8:00 PM</li>
+              <li>hello@srijiemporim.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Sri Ji Emporim. All rights reserved.</span>
+          <span>Jewelry &amp; Accessories Boutique</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Product Quick View Modal -->
+    <div
+      class="modal-backdrop"
+      id="product-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-product-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <button
+          class="modal-close"
+          id="product-modal-close"
+          type="button"
+          aria-label="Close product details"
+        >
+          &times;
+        </button>
+        <div class="product-modal-grid">
+          <img id="modal-product-img" class="product-modal-img" src="" alt="" />
+          <div class="product-modal-content">
+            <div>
+              <span class="product-category" id="modal-product-category"></span>
+              <h3 class="section-title" id="modal-product-title" style="font-size: 2rem"></h3>
+              <div class="modal-price" id="modal-product-price"></div>
+              <p id="modal-product-desc" style="color: var(--text-secondary); font-size: 0.94rem"></p>
+              <ul class="modal-specs" id="modal-product-specs"></ul>
+            </div>
+            <button type="button" class="btn btn-primary" id="modal-inquire-btn" style="width: 100%">
+              Inquire About This Piece
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div
+      class="modal-backdrop"
+      id="lightbox-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Gallery image viewer"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog lightbox-dialog">
+        <button
+          class="modal-close"
+          id="lightbox-close"
+          type="button"
+          aria-label="Close image viewer"
+        >
+          &times;
+        </button>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+        <div class="lightbox-bar">
+          <span class="lightbox-caption" id="lightbox-caption"></span>
+          <div class="lightbox-nav">
+            <button type="button" id="lightbox-prev">Prev</button>
+            <button type="button" id="lightbox-next">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
