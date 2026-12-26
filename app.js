@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Sri Ji Emporim — Interactive Jewellery Catalog, Gallery & Inquiry Logic
+   Sri Ji Emporium — Interactive Jewellery Catalog, Gallery & Inquiry Logic
    Atkhamba Bazar, Vrindavan · WhatsApp: +91 99979 47888
    ========================================================================== */
 
@@ -37,7 +37,7 @@ const CATALOG_ITEMS = [
       'Material: Handcrafted pure silver',
       'Detailing: Hammered body with embossed floral border',
       'Emblem: Central “राधे” devotional medallion',
-      'Origin: Sri Ji Emporim, Atkhamba Bazar, Vrindavan',
+      'Origin: Sri Ji Emporium, Atkhamba Bazar, Vrindavan',
     ],
   },
   {
@@ -164,8 +164,8 @@ const CATALOG_ITEMS = [
 const GALLERY_ITEMS = [
   {
     src: 'images/sje-brand-card.png',
-    alt: 'Sri Ji Emporim official crest card — Atkhamba Bazar, Vrindavan',
-    caption: 'Sri Ji Emporim · Vrindavan',
+    alt: 'Sri Ji Emporium official crest card — Atkhamba Bazar, Vrindavan',
+    caption: 'Sri Ji Emporium · Vrindavan',
     featured: true,
   },
   {
@@ -201,7 +201,7 @@ const GALLERY_ITEMS = [
 ];
 
 const buildWhatsAppLink = (itemName) => {
-  const text = `Hello Sri Ji Emporim, I would like to know the weight, availability, and price for "${itemName}".`;
+  const text = `Hello Sri Ji Emporium, I would like to know the weight, availability, and price for "${itemName}".`;
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 };
 
@@ -269,7 +269,7 @@ function renderCatalog() {
       (item) => `
       <article class="product-card" data-id="${item.id}">
         <div class="product-media">
-          <img src="${item.image}" alt="${item.name} — ${item.category} at Sri Ji Emporim" loading="lazy" />
+          <img src="${item.image}" alt="${item.name} — ${item.category} at Sri Ji Emporium" loading="lazy" />
           <span class="product-tag">${item.tag}</span>
         </div>
         <div class="product-body">
@@ -367,7 +367,7 @@ modalInquireBtn.addEventListener('click', () => {
     activeModalProduct.category === 'Jewellery'
       ? 'Jewellery & Pendants'
       : activeModalProduct.category;
-  messageBox.value = `Hello Sri Ji Emporim, I would like to inquire about "${activeModalProduct.name}". Please share availability, weight, and price.`;
+  messageBox.value = `Hello Sri Ji Emporium, I would like to inquire about "${activeModalProduct.name}". Please share availability, weight, and price.`;
   closeProductModal();
   document.getElementById('visit').scrollIntoView({ behavior: 'smooth' });
   setTimeout(() => document.getElementById('contact-name').focus(), 450);
@@ -483,7 +483,7 @@ contactForm.addEventListener('submit', (e) => {
   }
 
   const waText = [
-    `Hello Sri Ji Emporim,`,
+    `Hello Sri Ji Emporium,`,
     `Name: ${name}`,
     phone ? `Phone: ${phone}` : '',
     `Email: ${email}`,

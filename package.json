@@ -1,7 +1,7 @@
 {
   "name": "sri-ji-emporim-web",
   "version": "1.0.0",
-  "description": "Modern minimalist boutique website for Sri Ji Emporim",
+  "description": "Modern minimalist boutique website for Sri Ji Emporium",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

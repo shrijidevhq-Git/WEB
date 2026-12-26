@@ -50,5 +50,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Sri Ji Emporim server running at http://localhost:${PORT}`);
+  console.log(`Sri Ji Emporium server running at http://localhost:${PORT}`);
 });
