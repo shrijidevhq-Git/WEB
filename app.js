@@ -516,16 +516,58 @@ const GALLERY_ITEMS = [
   },
 ];
 
-const buildWhatsAppLink = (itemName) => {
-  const text = `Hello Sri Ji Emporium, I would like to know the weight, availability, and price for "${itemName}".`;
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+const CATEGORY_QUESTIONS = {
+  Jewellery: [
+    '1. Current price & approximate weight',
+    '2. Purity / finish details (gold or silver)',
+    '3. Availability, chain/ring sizing & delivery timeline',
+  ],
+  'Thakur Ji Seva': [
+    '1. Current price & approximate silver weight',
+    '2. Available sizes / vigrah size compatibility',
+    '3. Availability & dispatch / packaging details',
+  ],
+  'Charan Paduka': [
+    '1. Current price & approximate pair weight',
+    '2. Available dimensions / size options',
+    '3. Availability & temple gifting packaging',
+  ],
+  'Spiritual Decor': [
+    '1. Current price & approximate silver weight',
+    '2. Dimensions & finish details',
+    '3. Availability & gift box / shipping options',
+  ],
 };
+
+const buildWhatsAppMessage = (product) => {
+  const questions = CATEGORY_QUESTIONS[product.category] || [
+    '1. Current price & approximate weight',
+    '2. Available size / finish options',
+    '3. Availability & delivery timeline',
+  ];
+
+  return [
+    `Namaste Sri Ji Emporium! 🙏`,
+    `I would like to enquire about:`,
+    ``,
+    `• Product: ${product.name}`,
+    `• Category: ${product.category}`,
+    `• Edition: ${product.tag}`,
+    ``,
+    `Could you please share:`,
+    ...questions,
+    ``,
+    `Thank you!`,
+  ].join('\n');
+};
+
+const buildWhatsAppLink = (product) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildWhatsAppMessage(product))}`;
 
 // State
 let activeCategory = 'All';
 let searchQuery = '';
 let currentLightboxIndex = 0;
-let activeModalProduct = null;
 
 // DOM References
 const catalogGrid = document.getElementById('catalog-grid');
@@ -536,7 +578,8 @@ const galleryGrid = document.getElementById('gallery-grid');
 const productModal = document.getElementById('product-modal');
 const productModalClose = document.getElementById('product-modal-close');
 const modalWhatsappBtn = document.getElementById('modal-whatsapp-btn');
-const modalInquireBtn = document.getElementById('modal-inquire-btn');
+const modalWaPreview = document.getElementById('modal-wa-preview');
+const modalCopyQueryBtn = document.getElementById('modal-copy-query-btn');
 
 const lightboxModal = document.getElementById('lightbox-modal');
 const lightboxClose = document.getElementById('lightbox-close');
@@ -547,9 +590,6 @@ const lightboxNext = document.getElementById('lightbox-next');
 
 const menuToggle = document.getElementById('menu-toggle');
 const navLinks = document.getElementById('nav-links');
-
-const contactForm = document.getElementById('contact-form');
-const formFeedback = document.getElementById('form-feedback');
 
 /* ==========================================================================
    Catalog Rendering & Filtering
@@ -646,9 +686,8 @@ searchInput.addEventListener('input', (e) => {
    Product Quick View Modal
    ========================================================================== */
 function openProductModal(product) {
-  activeModalProduct = product;
   document.getElementById('modal-product-img').src = product.image;
-  document.getElementById('modal-product-img').alt = product.name;
+  document.getElementById('modal-product-img').alt = `${product.name} — ${product.category} at Sri Ji Emporium, Vrindavan`;
   document.getElementById('modal-product-category').textContent = product.category;
   document.getElementById('modal-product-title').textContent = product.name;
   document.getElementById('modal-product-price').textContent = product.priceLabel;
@@ -657,7 +696,10 @@ function openProductModal(product) {
   const specsList = document.getElementById('modal-product-specs');
   specsList.innerHTML = product.specs.map((spec) => `<li>• ${spec}</li>`).join('');
 
-  modalWhatsappBtn.href = buildWhatsAppLink(product.name);
+  const waMessage = buildWhatsAppMessage(product);
+  modalWaPreview.textContent = waMessage;
+  modalWhatsappBtn.href = buildWhatsAppLink(product);
+  modalCopyQueryBtn.textContent = 'Copy text';
 
   productModal.classList.add('open');
   productModal.setAttribute('aria-hidden', 'false');
@@ -675,18 +717,17 @@ productModal.addEventListener('click', (e) => {
   if (e.target === productModal) closeProductModal();
 });
 
-modalInquireBtn.addEventListener('click', () => {
-  if (!activeModalProduct) return;
-  const topicSelect = document.getElementById('contact-topic');
-  const messageBox = document.getElementById('contact-message');
-  topicSelect.value =
-    activeModalProduct.category === 'Jewellery'
-      ? 'Jewellery & Pendants'
-      : activeModalProduct.category;
-  messageBox.value = `Hello Sri Ji Emporium, I would like to inquire about "${activeModalProduct.name}". Please share availability, weight, and price.`;
-  closeProductModal();
-  document.getElementById('visit').scrollIntoView({ behavior: 'smooth' });
-  setTimeout(() => document.getElementById('contact-name').focus(), 450);
+modalCopyQueryBtn.addEventListener('click', async () => {
+  const text = modalWaPreview.textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+    modalCopyQueryBtn.textContent = 'Copied!';
+    setTimeout(() => {
+      modalCopyQueryBtn.textContent = 'Copy text';
+    }, 1800);
+  } catch {
+    modalCopyQueryBtn.textContent = 'Select & copy';
+  }
 });
 
 /* ==========================================================================
@@ -773,49 +814,42 @@ navLinks.querySelectorAll('a').forEach((link) => {
 });
 
 /* ==========================================================================
-   Contact Form -> Opens Real Pre-filled WhatsApp Inquiry
+   SEO: Inject Structured Product Catalog Schema (JSON-LD ItemList)
    ========================================================================== */
-contactForm.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const name = document.getElementById('contact-name').value.trim();
-  const phone = document.getElementById('contact-phone').value.trim();
-  const email = document.getElementById('contact-email').value.trim();
-  const topic = document.getElementById('contact-topic').value;
-  const message = document.getElementById('contact-message').value.trim();
+function injectProductSchema() {
+  const siteUrl = 'https://shrijidevhq-git.github.io/WEB/';
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Sri Ji Emporium — Jewellery & Thakur Ji Seva Catalog',
+    itemListElement: CATALOG_ITEMS.map((item, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      item: {
+        '@type': 'Product',
+        name: item.name,
+        category: item.category,
+        description: item.description,
+        image: siteUrl + item.image,
+        brand: {
+          '@type': 'Brand',
+          name: 'Sri Ji Emporium',
+        },
+        offers: {
+          '@type': 'Offer',
+          availability: 'https://schema.org/InStock',
+          priceCurrency: 'INR',
+          url: siteUrl + '#collections',
+        },
+      },
+    })),
+  };
 
-  formFeedback.className = 'form-feedback';
-
-  if (!name || !email || !message) {
-    formFeedback.textContent = 'Please complete your name, email address, and message.';
-    formFeedback.classList.add('error');
-    return;
-  }
-
-  const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  if (!emailValid) {
-    formFeedback.textContent = 'Please enter a valid email address so we can reply.';
-    formFeedback.classList.add('error');
-    return;
-  }
-
-  const waText = [
-    `Hello Sri Ji Emporium,`,
-    `Name: ${name}`,
-    phone ? `Phone: ${phone}` : '',
-    `Email: ${email}`,
-    `Topic: ${topic}`,
-    `Message: ${message}`,
-  ]
-    .filter(Boolean)
-    .join('\n');
-
-  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
-  window.open(waUrl, '_blank', 'noopener,noreferrer');
-
-  formFeedback.textContent = `Thank you, ${name}. WhatsApp is opening with your "${topic}" inquiry for +91 99979 47888.`;
-  formFeedback.classList.add('success');
-  contactForm.reset();
-});
+  const script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.textContent = JSON.stringify(schema);
+  document.head.appendChild(script);
+}
 
 /* ==========================================================================
    Scroll Reveal Animations
@@ -837,3 +871,4 @@ document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 // Initialize
 renderCatalog();
 renderGallery();
+injectProductSchema();
